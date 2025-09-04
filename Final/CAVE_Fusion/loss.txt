@@ -1,0 +1,13 @@
+The total loss, loss1, loss2 is : 
+
+
+The loss at 0th epoch is6.6121.
+The loss at 1th epoch is3.1968.
+The loss at 2th epoch is2.5475.
+The loss at 3th epoch is2.3273.
+The loss at 4th epoch is2.1487.
+The loss at 5th epoch is2.0723.
+The loss at 6th epoch is2.0436.
+The loss at 7th epoch is2.0551.
+The loss at 8th epoch is1.7448.
+The loss at 9th epoch is1.7274.

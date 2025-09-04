@@ -1,0 +1,4 @@
+The total loss, loss1, loss2 is : 
+
+
+Total traing time is 0.0.
